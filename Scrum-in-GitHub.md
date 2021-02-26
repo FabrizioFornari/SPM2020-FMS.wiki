@@ -1,3 +1,5 @@
+<img src="https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/ScrumFramework2020_klein.png">
+
 The development of this project was organized following the Scrum methodology.  
 The Issues section represent the product backlog and therefore the typical user stories adopted in the Scrum methodology; we chose to create a branch for each user story.  
 User stories provided us a place to talk about needs for the final users and also for discussing features, requirements and the development of the project as a whole.  
