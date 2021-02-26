@@ -4,6 +4,6 @@
 ### * [[Backend]]
 ### * [[Frontend]]
 ### * [[Testing]]
-**      * [[JUnit]]**  
-**      * [[Selenium]]**  
-**      * [[Jenkins]]**
+      * [[JUnit]]  
+      * [[Selenium]]  
+      * [[Jenkins]]  
