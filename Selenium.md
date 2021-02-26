@@ -1,4 +1,4 @@
-<img src="https://www.selenium.dev/images/selenium_logo_square_green.png" width="100" height="100">  
+<img src="https://www.selenium.dev/images/selenium_logo_square_green.png" width="100" height="100"> <br>
 
 Selenium is a portable framework for testing web applications that provides a tool for authoring functional tests without the need to learn a test scripting language.   
 It also provides a test domain-specific language to write tests in a number of popular programming languages.  
