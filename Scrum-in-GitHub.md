@@ -1,4 +1,4 @@
-<img src="https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/ScrumFramework2020_klein.png">
+<img src="https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/ScrumFramework2020_klein.png"> <br>
 
 The development of this project was organized following the Scrum methodology.  
 The Issues section represent the product backlog and therefore the typical user stories adopted in the Scrum methodology; we chose to create a branch for each user story.  
