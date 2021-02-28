@@ -1,1 +1,1 @@
-<img src="https://www.selenium.dev/images/selenium_logo_square_green.png"> <br>
+<img src="https://maven.apache.org/images/maven-logo-black-on-white.png"> <br>
