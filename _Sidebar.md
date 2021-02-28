@@ -2,10 +2,11 @@
 - [[Home]]
 ### Overview 
 - [[How it was developed]]
-- [[Scrum in GitHub]]
+- [[How we applied Scrum in GitHub]]
 - [[How it works]]
 - [[Scrum]]
 - [[DevOps]]
+- [[Continuous Integration]]
 - [[Maven]]
 ### BPMN
 - [[BPMN]]
@@ -30,4 +31,3 @@
 - [[JUnit]]  
 - [[Selenium]]  
 - [[Jenkins]]  
-- [[Continuous Integration]]
