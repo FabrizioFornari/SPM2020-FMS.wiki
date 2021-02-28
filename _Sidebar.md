@@ -7,7 +7,6 @@
 - [[Scrum]]
 - [[DevOps]]
 - [[Continuous Integration]]
-- [[Maven]]
 ### BPMN
 - [[BPMN]]
 - BPMN diagrams
