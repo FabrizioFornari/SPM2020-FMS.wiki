@@ -2,7 +2,7 @@
 - [[Home]]
 ### Overview 
 - [[How it was developed]]
-- [[How we applied Scrum in GitHub]]
+- [[Scrum in GitHub]]
 - [[How it works]]
 - [[Scrum]]
 - [[DevOps]]
