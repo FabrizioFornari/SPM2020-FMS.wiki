@@ -1,9 +1,13 @@
 ### Home
 - [[Home]]
-### Description 
-- [[How it works]]
+### Overview 
+- [[How it was developed]]
 - [[Scrum in GitHub]]
-### BPMN
+- [[How it works]]
+- [[Scrum]]
+- [[DevOps]]
+- [[Maven]]
+### BPMN diagram
 - [Home page](https://raw.githubusercontent.com/FabrizioFornari/SPM2020-FMS/main/BPMN/Home%20page.png)
   - [Login](https://raw.githubusercontent.com/FabrizioFornari/SPM2020-FMS/main/BPMN/Login%20sub-process.png)   
   - [Registration](https://raw.githubusercontent.com/FabrizioFornari/SPM2020-FMS/main/BPMN/Registration%20sub-process.png)
