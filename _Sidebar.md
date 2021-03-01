@@ -6,7 +6,6 @@
 - [[How it works]]
 - [[Scrum]]
 - [[DevOps]]
-- [[Continuous Integration]]
 ### BPMN
 - [[BPMN]]
 - BPMN diagrams
