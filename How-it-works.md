@@ -8,5 +8,5 @@ Once the app has assigned him a spot, he has got 5 minutes to park his car withi
 **Policemen** use the app to search into the database for the relevant data about a specific parking spot or a specific car (license plate), with the aim of properly managing the various situations that can happen.  
 The app is designed for sending to the policemen a notification when a spot is illegally occupied.  
 The hardware component is abstracted but you can imagine that there are sensors whose aim is to let the system know whether a parking spot is occupied or not.  
-If a spot is occupied, then an assignment must be registered into the database; if there is no current assignment for that spot, then the app sends a notification to the policeman, who can manage the violation in the proper way.
+If a spot is occupied, then an assignment must be registered into the database; if there is no current assignment for that spot, then the app sends a notification to the policeman, who can manage the violation in the proper way.  
 The most common interactions between the application and the various users are shown in the BPMN diagrams section of this wiki.
