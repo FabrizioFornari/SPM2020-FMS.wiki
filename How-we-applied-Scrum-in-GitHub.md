@@ -7,6 +7,6 @@ This was our first project developed using the Scrum framework, so at the very b
 In the first two sprints we underestimate a couple of them, so we ended the sprint with some user stories not fully completed.  
 After that, we found our velocity and we managed to complete every user story within the sprint's deadline.  
 The typical Scrum task board of each sprint was managed in the [Projects](https://github.com/FabrizioFornari/SPM2020-FMS/projects) section, in which each user story of the sprint backlog was divided into tasks.  
-This allowed us to have, at every single moment, a complete overview of the evolution of the whole sprint backlog, with the tasks not yet started grouped in the “To do” column, the task under current development grouped in the “In progress” column, and finally the tasks already done grouped in the “Done” column.  
+This allowed us to have, at every single moment, a complete overview of the evolution of the whole sprint backlog, with the tasks not yet started gathered in the “To do” column, the tasks under current development gathered in the “In progress” column, and finally the tasks already done gathered in the “Done” column.  
 <br>
 <img src="https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/ScrumFramework2020_klein.png"> <br>
