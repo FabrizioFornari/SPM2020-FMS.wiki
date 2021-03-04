@@ -1,5 +1,5 @@
 ### Overview
-- [Intro [Home]] 
+- [Intro](Home) 
 - [[How it was developed]]
 - [[How we applied Scrum in GitHub]]
 - [[How it works]]
