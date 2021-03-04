@@ -1,6 +1,5 @@
-### Home
-- [[Home]]
-### Overview 
+### Overview
+- [[Intro]] 
 - [[How it was developed]]
 - [[How we applied Scrum in GitHub]]
 - [[How it works]]
